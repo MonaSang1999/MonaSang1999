@@ -1,16 +1,14 @@
-## Hi there 👋
+## Hi I'm Mona! 👋
 
-<!--
-**MonaSang1999/MonaSang1999** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm working at the intersection of Investment and Technology.
 
-Here are some ideas to get you started:
+## 🔍 Areas of Interest
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Global Macro & Cross-Asset Research
+- Engineering
+- Quantitative Research & Investment Analytics
+
+## 🌱 Currently Learning
+- RAG and Agentic AI
+- Front-end Web Developing
+- Investment Research Strategy
